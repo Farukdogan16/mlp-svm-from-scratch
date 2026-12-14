@@ -1,0 +1,6 @@
+# Çekirdek: algoritmaların tüm matematiği yalnızca NumPy ile yazılır.
+numpy>=1.24
+# Yardımcılar (şartnamede izin verilen kapsam):
+pandas>=1.5          # veri okuma, sonuç tabloları
+matplotlib>=3.6      # grafikler
+scikit-learn>=1.2    # YALNIZCA train_test_split + başarım metrikleri

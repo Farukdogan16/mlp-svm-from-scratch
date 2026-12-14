@@ -1,0 +1,11 @@
+| dataset | split | n_samples | n_positive | positive_ratio | n_features | sparsity |
+| --- | --- | --- | --- | --- | --- | --- |
+| HTRU2 | train | 12528 | 1147 | 0.0916 | 8 | 0.0000 |
+| HTRU2 | val | 1790 | 164 | 0.0916 | 8 | 0.0000 |
+| HTRU2 | test | 3580 | 328 | 0.0916 | 8 | 0.0000 |
+| SMS-BoW | train | 3901 | 523 | 0.1341 | 2991 | 0.9959 |
+| SMS-BoW | val | 558 | 75 | 0.1344 | 2991 | 0.9960 |
+| SMS-BoW | test | 1115 | 149 | 0.1336 | 2991 | 0.9959 |
+| SMS-TFIDF | train | 3901 | 523 | 0.1341 | 2991 | 0.9959 |
+| SMS-TFIDF | val | 558 | 75 | 0.1344 | 2991 | 0.9960 |
+| SMS-TFIDF | test | 1115 | 149 | 0.1336 | 2991 | 0.9959 |
